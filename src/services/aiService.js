@@ -4,7 +4,7 @@ import axios from 'axios';
 const API_KEY = import.meta.env.VITE_AI_API_KEY;
 console.log("Key Check:", import.meta.env.VITE_AI_API_KEY ? "Key Found!" : "Key Missing!");
 // Ensure there are no extra spaces or missing colons
-const BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
+const BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
 export const generateSummary = async (topic) => {
   if (!API_KEY) {
     throw new Error('Missing Gemini API Key. Please add VITE_AI_API_KEY to your .env file.');
